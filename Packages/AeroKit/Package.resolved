@@ -1,5 +1,5 @@
 {
-  "originHash" : "d94c3c9814c14c998ca676461c33f25e06370a51b23a0fbfd1b2cce6bedb7cc0",
+  "originHash" : "3757d72d1d2e38cdd64cad0511549de64234f3143d6a7186fc6bedf4e2c06e25",
   "pins" : [
     {
       "identity" : "displaylink",
@@ -15,8 +15,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/Lakr233/libghostty-spm",
       "state" : {
-        "revision" : "3404c8a2e6403d0a5e730eb08abdaa1c865a83e9",
-        "version" : "2.2.2026103001"
+        "revision" : "02251de7ba9568b299058ab799e61adb4e068682",
+        "version" : "2.2.2026122402"
       }
     },
     {
